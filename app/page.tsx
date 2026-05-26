@@ -1,7 +1,6 @@
+import GameCanvas from "@/src/components/GameCanvas";
+
+
 export default function Home() {
-  return (
-    <main className="w-screen h-screen bg-black text-white">
-      Spellyard
-    </main>
-  );
+  return <GameCanvas />;
 }
